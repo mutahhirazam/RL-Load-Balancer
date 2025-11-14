@@ -1,0 +1,57 @@
+[
+  {
+    "balancer": "RoundRobin",
+    "error_rate": 0.04047999999999996,
+    "avg_response_time": 0.2171326000001673,
+    "throughput": 222320.08167047068,
+    "total_requests": 100000,
+    "experiment_time": 0.4498019218444824,
+    "server_0_error_rate": 0.02036,
+    "server_0_health_score": 0.93798,
+    "server_1_error_rate": 0.05096,
+    "server_1_health_score": 0.868155,
+    "server_2_error_rate": 0.00916,
+    "server_2_health_score": 0.9668,
+    "server_3_error_rate": 0.08144,
+    "server_3_health_score": 0.77622
+  },
+  {
+    "balancer": "WeightedRoundRobin",
+    "error_rate": 0.037209999999999965,
+    "avg_response_time": 0.20525380000014418,
+    "throughput": 108906.49857748926,
+    "total_requests": 100000,
+    "experiment_time": 0.9182188510894775,
+    "server_0_error_rate": 0.020072716255112862,
+    "server_0_health_score": 0.9412545674897743,
+    "server_1_error_rate": 0.049950380416804496,
+    "server_1_health_score": 0.8591492391663911,
+    "server_2_error_rate": 0.010085451278101735,
+    "server_2_health_score": 0.9673490974437965,
+    "server_3_error_rate": 0.07712801986904493,
+    "server_3_health_score": 0.7860439602619101
+  },
+  {
+    "balancer": "RLBalancer",
+    "error_rate": 0.012839999999999963,
+    "avg_response_time": 0.1043300999999512,
+    "throughput": 112074.01800055098,
+    "total_requests": 100000,
+    "experiment_time": 0.8922674655914307,
+    "server_0_error_rate": 0.01821681446346326,
+    "server_0_health_score": 0.9404663710730735,
+    "server_1_error_rate": 0.050603118564283615,
+    "server_1_health_score": 0.8517687628714328,
+    "server_2_error_rate": 0.009625905117834356,
+    "server_2_health_score": 0.9645481897643313,
+    "server_3_error_rate": 0.090014064697609,
+    "server_3_health_score": 0.760871870604782,
+    "q_table_summary": {
+      "0": {
+        "max_q": 27.924868352974734,
+        "min_q": 27.265745371238868,
+        "best_action": 2
+      }
+    }
+  }
+]
